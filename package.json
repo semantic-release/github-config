@@ -1,0 +1,60 @@
+{
+  "name": "@semantic-release/github-config",
+  "type": "module",
+  "description": "semantic-release shareable config to publish npm packages with GitHub",
+  "version": "0.0.0-development",
+  "author": "Olabode Lawal-Shittabey (https://github.com/babblebey)",
+  "bugs": {
+    "url": "https://github.com/semantic-release/github-config/issues"
+  },
+  "dependencies": {
+    "@semantic-release/commit-analyzer": "^14.0.0",
+    "@semantic-release/github": "^13.0.0",
+    "@semantic-release/npm": "^14.0.0",
+    "@semantic-release/release-notes-generator": "^15.0.0"
+  },
+  "devDependencies": {
+    "prettier": "3.10.1"
+  },
+  "engines": {
+    "node": ">=26.13"
+  },
+  "files": [
+    "index.js"
+  ],
+  "homepage": "https://github.com/semantic-release/github-config#readme",
+  "keywords": [
+    "github",
+    "conventional-changelog",
+    "release",
+    "semantic-release",
+    "semantic-release-config",
+    "version"
+  ],
+  "license": "MIT",
+  "main": "index.js",
+  "peerDependencies": {
+    "@semantic-release/core": ">=1.0.0"
+  },
+  "prettier": {
+    "printWidth": 120,
+    "trailingComma": "es5"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/semantic-release/github-config.git"
+  },
+  "scripts": {
+    "lint": "prettier --check \"*.{js,json,md}\"",
+    "lint:fix": "prettier --write \"*.{js,json,md}\""
+  },
+  "renovate": {
+    "extends": [
+      "github>semantic-release/.github:renovate-config"
+    ]
+  }
+}
